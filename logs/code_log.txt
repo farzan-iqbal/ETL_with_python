@@ -1,0 +1,6 @@
+2025-10-03 08:57:11.451965: Data extraction complete. Initiating Transform process
+2025-10-03 08:57:11.469263: Data transformation complete. Initiating Loading process
+2025-10-03 08:57:12.021770: Data loaded to Database as a table, Executing queries
+2025-10-03 08:57:12.022072: Process Complete
+2025-10-03 08:57:12.175261: Process Complete
+2025-10-03 08:57:12.178202: Process Complete
